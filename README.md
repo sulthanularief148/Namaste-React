@@ -1,5 +1,7 @@
 # Namaste React — Food Ordering App
 
+**Live:** [celebrated-gecko-7cf414.netlify.app](https://celebrated-gecko-7cf414.netlify.app)
+
 **A Swiggy-style food ordering single-page app built while completing Akshay Saini's "Namaste React" course, plus my study notes on React and its tooling.**
 
 ![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)
